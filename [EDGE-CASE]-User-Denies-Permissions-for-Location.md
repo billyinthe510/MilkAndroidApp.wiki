@@ -1,0 +1,1 @@
+If user denies permission request for location permissions, handle this by stating that Location services will be off, or prompt to "Never ask again" or find a way to handle this case.
